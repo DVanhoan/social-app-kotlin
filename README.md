@@ -117,31 +117,44 @@ client/
 
 ## UI Screenshots
 
-![Login](docs/screenshots/login.png)
-
--
-
-![Registration screen](docs/screenshots/register.png)
-
--
-
-![News Feed](docs/screenshots/home.png)
-
--
-
-![Post creation](docs/screenshots/createPost.png)
-
--
-
-![Profile view](docs/screenshots/profile.png)
-
--
-
-![Chat interface](docs/screenshots/chat.png)
-
--
-
-![Friend list view](docs/screenshots/friends.png)
+<table>
+	<tr>
+		<td align="center">
+			<img src="docs/screenshots/login.png" alt="Login" width="280" /><br/>
+			Login
+		</td>
+		<td align="center">
+			<img src="docs/screenshots/register.png" alt="Registration screen" width="280" /><br/>
+			Registration
+		</td>
+		<td align="center">
+			<img src="docs/screenshots/home.png" alt="News Feed" width="280" /><br/>
+			News Feed
+		</td>
+	</tr>
+	<tr>
+		<td align="center">
+			<img src="docs/screenshots/createPost.png" alt="Post creation" width="280" /><br/>
+			Post Creation
+		</td>
+		<td align="center">
+			<img src="docs/screenshots/profile.png" alt="Profile view" width="280" /><br/>
+			Profile
+		</td>
+		<td align="center">
+			<img src="docs/screenshots/chat.png" alt="Chat interface" width="280" /><br/>
+			Chat
+		</td>
+	</tr>
+	<tr>
+		<td align="center">
+			<img src="docs/screenshots/friends.png" alt="Friend list view" width="280" /><br/>
+			Friends
+		</td>
+		<td></td>
+		<td></td>
+	</tr>
+</table>
 
 ## Getting Started
 
